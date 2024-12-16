@@ -1,0 +1,1 @@
+A more detailed explanation of why each technology was chosen and how they are integrated.
