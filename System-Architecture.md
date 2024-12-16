@@ -1,0 +1,1 @@
+A diagram or detailed explanation of how the frontend, backend, and database communicate.
